@@ -1,0 +1,130 @@
+[
+  {
+    "name": "-i",
+    "description": "Input file or stream",
+    "category": "input",
+    "examples": ["-i input.mp4", "-i /path/to/video.mov"],
+    "value_type": "filename"
+  },
+  {
+    "name": "-c:v",
+    "description": "Video codec selection",
+    "category": "codec",
+    "examples": ["-c:v libx264", "-c:v libx265", "-c:v copy"],
+    "aliases": ["-vcodec"],
+    "value_type": "codec_name"
+  },
+  {
+    "name": "-c:a",
+    "description": "Audio codec selection",
+    "category": "codec",
+    "examples": ["-c:a aac", "-c:a libmp3lame", "-c:a copy"],
+    "aliases": ["-acodec"],
+    "value_type": "codec_name"
+  },
+  {
+    "name": "-vf",
+    "description": "Video filter graph",
+    "category": "filter",
+    "examples": ["-vf scale=1280:720", "-vf \"fps=30,scale=1920:1080\""],
+    "value_type": "filter_chain"
+  },
+  {
+    "name": "-af",
+    "description": "Audio filter graph",
+    "category": "filter",
+    "examples": ["-af volume=0.5", "-af \"highpass=f=200\""],
+    "value_type": "filter_chain"
+  },
+  {
+    "name": "-f",
+    "description": "Force output format",
+    "category": "format",
+    "examples": ["-f mp4", "-f webm", "-f gif"],
+    "value_type": "format_name"
+  },
+  {
+    "name": "-crf",
+    "description": "Constant Rate Factor for quality control (0-51)",
+    "category": "codec",
+    "examples": ["-crf 23", "-crf 18", "-crf 28"],
+    "value_type": "number"
+  },
+  {
+    "name": "-b:v",
+    "description": "Video bitrate",
+    "category": "codec",
+    "examples": ["-b:v 1M", "-b:v 500k", "-b:v 2000k"],
+    "value_type": "bitrate"
+  },
+  {
+    "name": "-b:a",
+    "description": "Audio bitrate",
+    "category": "codec",
+    "examples": ["-b:a 128k", "-b:a 192k", "-b:a 320k"],
+    "value_type": "bitrate"
+  },
+  {
+    "name": "-ss",
+    "description": "Start time offset",
+    "category": "global",
+    "examples": ["-ss 30", "-ss 00:01:30", "-ss 90.5"],
+    "value_type": "time"
+  },
+  {
+    "name": "-t",
+    "description": "Duration limit",
+    "category": "global",
+    "examples": ["-t 60", "-t 00:02:00", "-t 120.5"],
+    "value_type": "time"
+  },
+  {
+    "name": "-to",
+    "description": "End time position",
+    "category": "global",
+    "examples": ["-to 120", "-to 00:03:00"],
+    "value_type": "time"
+  },
+  {
+    "name": "-s",
+    "description": "Video frame size (WxH)",
+    "category": "global",
+    "examples": ["-s 1920x1080", "-s 1280x720", "-s 640x480"],
+    "value_type": "size"
+  },
+  {
+    "name": "-r",
+    "description": "Frame rate in fps",
+    "category": "global",
+    "examples": ["-r 30", "-r 24", "-r 60"],
+    "value_type": "number"
+  },
+  {
+    "name": "-an",
+    "description": "Disable audio stream",
+    "category": "global",
+    "examples": ["-an"],
+    "value_type": "none"
+  },
+  {
+    "name": "-vn",
+    "description": "Disable video stream",
+    "category": "global",
+    "examples": ["-vn"],
+    "value_type": "none"
+  },
+  {
+    "name": "-y",
+    "description": "Overwrite output files",
+    "category": "global",
+    "examples": ["-y"],
+    "value_type": "none"
+  },
+  {
+    "name": "-n",
+    "description": "Never overwrite output files",
+    "category": "global",
+    "examples": ["-n"],
+    "value_type": "none"
+  }
+]
